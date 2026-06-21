@@ -1,0 +1,16 @@
+{
+  "name": "STV Benken",
+  "short_name": "STV Benken",
+  "start_url": "/tv-app/uebersicht",
+  "scope": "/tv-app/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c8102e",
+  "icons": [
+    {
+      "src": "https://cdn.prod.website-files.com/6957bca7617e0823c9609312/695910565d059965722232ac_Logo-STV-Benken-256x256px.jpg",
+      "sizes": "256x256",
+      "type": "image/jpeg"
+    }
+  ]
+}
